@@ -1,8 +1,8 @@
 {
  "numbers": {
-  "pull_requests": 1102,
-  "flake_commits": 1453,
-  "skills": 20
+  "pull_requests": 1122,
+  "flake_commits": 1482,
+  "skills": 21
  },
  "weeks": [
   {
@@ -364,10 +364,10 @@
   },
   {
    "week": "2026-11-30",
-   "commits": 66,
-   "pull_requests": 7,
-   "issues": 10,
-   "private": 342
+   "commits": 118,
+   "pull_requests": 26,
+   "issues": 11,
+   "private": 506
   }
  ]
 }
