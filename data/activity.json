@@ -1,17 +1,10 @@
 {
  "numbers": {
-  "pull_requests": 1292,
-  "flake_commits": 2088,
+  "pull_requests": 1304,
+  "flake_commits": 2149,
   "skills": 25
  },
  "weeks": [
-  {
-   "week": "2025-12-22",
-   "commits": 0,
-   "pull_requests": 0,
-   "issues": 0,
-   "private": 90
-  },
   {
    "week": "2025-12-29",
    "commits": 2,
@@ -364,10 +357,17 @@
   },
   {
    "week": "2026-12-14",
-   "commits": 251,
-   "pull_requests": 58,
-   "issues": 19,
-   "private": 848
+   "commits": 315,
+   "pull_requests": 70,
+   "issues": 27,
+   "private": 932
+  },
+  {
+   "week": "2026-12-21",
+   "commits": 0,
+   "pull_requests": 0,
+   "issues": 1,
+   "private": 10
   }
  ]
 }
