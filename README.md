@@ -94,7 +94,7 @@ Code that compiles proves nothing to me until I watch it run on a board. That ha
   <source media="(prefers-color-scheme: light) and (min-width: 1280px)" srcset="assets/readouts-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/readouts-dark-narrow.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/readouts-light-narrow.svg">
-  <img src="assets/readouts-light.svg" alt="Seven-segment readouts: 1,312 pull requests (merged, 52 weeks), 2,188 flake commits (4 machines), 25 agent skills (in my flake), 11 upstream PRs (merged), 4 agent CLIs (one rule set).">
+  <img src="assets/readouts-light.svg" alt="Seven-segment readouts: 1,323 pull requests (merged, 52 weeks), 2,214 flake commits (4 machines), 25 agent skills (in my flake), 11 upstream PRs (merged), 4 agent CLIs (one rule set).">
 </picture>
 </p>
 
@@ -104,7 +104,7 @@ Code that compiles proves nothing to me until I watch it run on a board. That ha
   <source media="(prefers-color-scheme: light) and (min-width: 1280px)" srcset="assets/year-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/year-dark-narrow.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/year-light-narrow.svg">
-  <img src="assets/year-light.svg" alt="Four logic analyzer channels over 52 weeks, with totals: commits 4,587, PRs opened 1,394, issues 584, private repos 12,422.">
+  <img src="assets/year-light.svg" alt="Four logic analyzer channels over 52 weeks, with totals: commits 4,606, PRs opened 1,407, issues 586, private repos 12,531.">
 </picture>
 </p>
 
